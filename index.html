@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LEFT SIDEBAR NAV ===== -->
+  <nav class="sidebar">
+    <div class="sidebar-logo">
+      <!-- insta_logo.svg inlined -->
+      <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="logo-text">Instagram</span>
+    </div>
+
+    <ul class="nav-links">
+      <li class="nav-item active">
+        <a href="#">
+          <!-- home_icon.svg inlined -->
+          <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/>
+            <polyline points="9 21 9 13 15 13 15 21"/>
+          </svg>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <span>Search</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <!-- navigator_icon.svg inlined -->
+          <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+          <span>Explore</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+          </svg>
+          <span>Reels</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+          <span>Messages</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span>Notifications</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+          </svg>
+          <span>Create</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#">
+          <!-- dog.svg avatar replaced with CSS circle avatar -->
+          <div class="nav-avatar"></div>
+          <span>Profile</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="sidebar-more">
+      <a href="#">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>More</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN FEED ===== -->
+  <main class="main-content">
+
+    <!-- STORIES -->
+    <div class="stories-container">
+      <div class="story">
+        <div class="story-avatar story-add">
+          <!-- dog.svg replaced with CSS avatar -->
+          <div class="dog-avatar"></div>
+          <span class="story-add-icon">+</span>
+        </div>
+        <span class="story-name">Your story</span>
+      </div>
+      <div class="story">
+        <div class="story-avatar story-ring">
+          <img src="https://i.pravatar.cc/56?img=1" alt="marlboro" />
+        </div>
+        <span class="story-name">marlboro.i...</span>
+      </div>
+      <div class="story">
+        <div class="story-avatar story-ring">
+          <img src="https://i.pravatar.cc/56?img=2" alt="senna" />
+        </div>
+        <span class="story-name">senna_fan</span>
+      </div>
+      <div class="story">
+        <div class="story-avatar story-ring">
+          <img src="https://i.pravatar.cc/56?img=3" alt="kangpvnp" />
+        </div>
+        <span class="story-name">kangpvnp</span>
+      </div>
+      <div class="story">
+        <div class="story-avatar story-ring">
+          <img src="https://i.pravatar.cc/56?img=4" alt="discovery" />
+        </div>
+        <span class="story-name">discovery_w</span>
+      </div>
+      <div class="story">
+        <div class="story-avatar story-ring">
+          <img src="https://i.pravatar.cc/56?img=5" alt="ace" />
+        </div>
+        <span class="story-name">ace_photos</span>
+      </div>
+    </div>
+
+    <!-- POST 1 — Senna / Car -->
+    <article class="post">
+      <div class="post-header">
+        <div class="post-user">
+          <div class="post-avatar story-ring">
+            <img src="https://i.pravatar.cc/32?img=1" alt="marlborodiles" />
+          </div>
+          <div class="post-user-info">
+            <span class="post-username">marlborodiles</span>
+            <span class="post-time">2h</span>
+          </div>
+        </div>
+        <button class="post-more">
+          <svg width="20" height="4" viewBox="0 0 20 4" fill="currentColor">
+            <circle cx="2" cy="2" r="2"/><circle cx="10" cy="2" r="2"/><circle cx="18" cy="2" r="2"/>
+          </svg>
+        </button>
+      </div>
+      <div class="post-image">
+        <img src="https://images.unsplash.com/photo-1541348263662-e068662d82af?w=600&h=600&fit=crop" alt="Post photo" />
+      </div>
+      <div class="post-actions">
+        <div class="post-actions-left">
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <button class="action-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </button>
+      </div>
+      <div class="post-likes">514 likes</div>
+      <div class="post-caption">
+        <span class="post-username">marlborodiles</span> Remembering the legendary Ayrton Senna. Racing driver captain legendary spirit, racing always like #legend ❤️
+      </div>
+      <div class="post-comments-link">View all 14 comments</div>
+      <div class="post-timestamp">2 HOURS AGO</div>
+      <div class="post-add-comment">
+        <span class="emoji-btn">😊</span>
+        <input type="text" placeholder="Add a comment..." class="comment-input" />
+        <button class="post-btn">Post</button>
+      </div>
+    </article>
+
+    <!-- POST 2 — String Theory -->
+    <article class="post">
+      <div class="post-header">
+        <div class="post-user">
+          <div class="post-avatar">
+            <img src="https://i.pravatar.cc/32?img=3" alt="kangpvnp" />
+          </div>
+          <div class="post-user-info">
+            <span class="post-username">kangpvnp</span>
+            <span class="post-time">4h</span>
+          </div>
+        </div>
+        <button class="post-more">
+          <svg width="20" height="4" viewBox="0 0 20 4" fill="currentColor">
+            <circle cx="2" cy="2" r="2"/><circle cx="10" cy="2" r="2"/><circle cx="18" cy="2" r="2"/>
+          </svg>
+        </button>
+      </div>
+      <div class="post-image post-image-banner">
+        <div class="string-theory-banner">
+          <span class="st-title">STRING THEORY</span>
+          <div class="st-icon">🎵</div>
+        </div>
+        <div class="rejected-overlay">
+          <span class="badge badge-purple">Pending</span>
+          <span class="badge badge-red">REJECTED</span>
+          <span class="badge badge-blue">Accepted</span>
+        </div>
+      </div>
+      <div class="post-actions">
+        <div class="post-actions-left">
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <button class="action-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </button>
+      </div>
+      <div class="post-likes">6,7k likes</div>
+      <div class="post-caption">
+        <span class="post-username">kangpvnp</span> I'm very rude I'm just upload it on YouTube so people can Credit Different versions of the first illustrated... <span class="more-btn">more</span>
+      </div>
+      <div class="post-comments-link">View all 7 comments</div>
+      <div class="post-comment-preview"><span class="post-username">kangpvnp</span> @come.. careful please and open the first illustrated!</div>
+      <div class="post-comment-preview"><span class="post-username">kangpvnp</span> Guaranteed. Guaranteed its not interesting.</div>
+      <div class="post-timestamp">4 HOURS AGO</div>
+      <div class="post-add-comment">
+        <span class="emoji-btn">😊</span>
+        <input type="text" placeholder="Add a comment..." class="comment-input" />
+        <button class="post-btn">Post</button>
+      </div>
+    </article>
+
+    <!-- SUGGESTED FOR YOU -->
+    <div class="suggested-feed">
+      <div class="suggested-feed-header">
+        <span>Suggested for you</span>
+        <a href="#">See All</a>
+      </div>
+      <div class="suggested-feed-users">
+        <div class="suggested-feed-user">
+          <div class="suggested-avatar"><img src="https://i.pravatar.cc/56?img=10" alt="Ann Huddle" /></div>
+          <span class="suggested-username">Ann Huddle</span>
+          <span class="suggested-sub">Followed by user</span>
+          <button class="follow-btn">Follow</button>
+        </div>
+        <div class="suggested-feed-user">
+          <div class="suggested-avatar"><img src="https://i.pravatar.cc/56?img=12" alt="Abigail" /></div>
+          <span class="suggested-username">Abigail Natalie...</span>
+          <span class="suggested-sub">Followed by user</span>
+          <button class="follow-btn">Follow</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST 3 — Eagle/Nature -->
+    <article class="post">
+      <div class="post-header">
+        <div class="post-user">
+          <div class="post-avatar story-ring">
+            <img src="https://i.pravatar.cc/32?img=20" alt="discovery" />
+          </div>
+          <div class="post-user-info">
+            <span class="post-username">discovery.1</span>
+            <span class="post-time">6h</span>
+          </div>
+        </div>
+        <button class="post-more">
+          <svg width="20" height="4" viewBox="0 0 20 4" fill="currentColor">
+            <circle cx="2" cy="2" r="2"/><circle cx="10" cy="2" r="2"/><circle cx="18" cy="2" r="2"/>
+          </svg>
+        </button>
+      </div>
+      <div class="post-image">
+        <img src="https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=600&h=600&fit=crop" alt="Eagle" />
+      </div>
+      <div class="post-actions">
+        <div class="post-actions-left">
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#ed4956" stroke="#ed4956" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </button>
+          <button class="action-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <button class="action-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </button>
+      </div>
+      <div class="post-likes">79,1k likes</div>
+      <div class="post-caption">
+        <span class="post-username">discovery.1</span> If you look at this soaring vision you see the freedom we all seek as humans, as birds in the sky. 🦅 ❤️ #wildlife #eagle #nature
+      </div>
+      <div class="post-comments-link">View all 254 comments</div>
+      <div class="post-timestamp">6 HOURS AGO</div>
+      <div class="post-add-comment">
+        <span class="emoji-btn">😊</span>
+        <input type="text" placeholder="Add a comment..." class="comment-input" />
+        <button class="post-btn">Post</button>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ===== RIGHT SIDEBAR ===== -->
+  <aside class="right-sidebar">
+    <div class="right-profile">
+      <div class="right-avatar">
+        <!-- dog.svg replaced with CSS avatar -->
+        <div class="dog-avatar"></div>
+      </div>
+      <div class="right-profile-info">
+        <span class="right-username">hemanth_k</span>
+        <span class="right-name">Hemanth Kumar</span>
+      </div>
+      <button class="switch-btn">Switch</button>
+    </div>
+
+    <div class="suggestions-section">
+      <div class="suggestions-header">
+        <span>Suggestions for you</span>
+        <a href="#">See All</a>
+      </div>
+      <div class="suggestion-item">
+        <div class="suggestion-avatar"><img src="https://i.pravatar.cc/32?img=5" alt="xavi" /></div>
+        <div class="suggestion-info">
+          <span class="suggestion-username">xavi__</span>
+          <span class="suggestion-sub">Followed by marlboro.inc</span>
+        </div>
+        <button class="follow-link">Follow</button>
+      </div>
+      <div class="suggestion-item">
+        <div class="suggestion-avatar"><img src="https://i.pravatar.cc/32?img=6" alt="prajwal" /></div>
+        <div class="suggestion-info">
+          <span class="suggestion-username">prajwal_f</span>
+          <span class="suggestion-sub">Suggested for you</span>
+        </div>
+        <button class="follow-link">Follow</button>
+      </div>
+      <div class="suggestion-item">
+        <div class="suggestion-avatar"><img src="https://i.pravatar.cc/32?img=7" alt="_th_p_" /></div>
+        <div class="suggestion-info">
+          <span class="suggestion-username">_th_p_</span>
+          <span class="suggestion-sub">Suggested for you</span>
+        </div>
+        <button class="follow-link">Follow</button>
+      </div>
+      <div class="suggestion-item">
+        <div class="suggestion-avatar"><img src="https://i.pravatar.cc/32?img=8" alt="roh_k2" /></div>
+        <div class="suggestion-info">
+          <span class="suggestion-username">roh_k2</span>
+          <span class="suggestion-sub">Suggested for you</span>
+        </div>
+        <button class="follow-link">Follow</button>
+      </div>
+      <div class="suggestion-item">
+        <div class="suggestion-avatar"><img src="https://i.pravatar.cc/32?img=9" alt="sakit8" /></div>
+        <div class="suggestion-info">
+          <span class="suggestion-username">sakit8</span>
+          <span class="suggestion-sub">Suggested for you</span>
+        </div>
+        <button class="follow-link">Follow</button>
+      </div>
+    </div>
+
+    <div class="right-footer">
+      <div class="footer-links">
+        <a href="#">About</a> · <a href="#">Help</a> · <a href="#">Press</a> · <a href="#">API</a> · <a href="#">Jobs</a> · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Locations</a> · <a href="#">Language</a>
+      </div>
+      <p class="footer-copy">© 2024 Instagram from Meta</p>
+    </div>
+  </aside>
+
+</body>
+</html>
